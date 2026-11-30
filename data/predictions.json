@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-02",
+  "lastUpdated": "2026-11-30",
   "biology": {
     "title": "Biology and Physical Health",
     "description": "Timeline: 5-10 years after powerful AI development to achieve '50-100 years of progress'",
@@ -7,12 +7,17 @@
       {
         "title": "Infectious Disease Prevention",
         "description": "Reliable prevention and treatment of nearly all natural infectious disease",
-        "progress": 33,
+        "progress": 31,
         "evidence": [
           {
             "title": "Pennsylvania officials report state's third death involving measles",
             "url": "https://www.statnews.com/2026/09/14/third-measles-related-death-pennsylvania-outbreak/",
             "date": "2026-09-14"
+          },
+          {
+            "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
+            "url": "https://news.un.org/feed/view/en/story/2026/11/1168894",
+            "date": "2026-11-27"
           }
         ]
       },

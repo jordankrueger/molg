@@ -3,6 +3,15 @@
 Automated weekly evaluation of AI progress predictions.
 Each entry shows what was scanned, what changed, and why.
 
+## 2026-11-30
+
+**Articles found:** 188 | **Sent to the model:** 80 | **Overall progress:** 17.9%
+
+**Changes:**
+- **Infectious Disease Prevention** (biology): 33% → 31% — Official WHO data shows the US, Mexico and Bolivia lost measles elimination status this month. This is solid official evidence that prevention of a vaccine-preventable infectious disease moved backward, and the downgrade applies whether or not AI was involved.
+
+**Summary:** I reviewed this week's science, health and policy stories. Several came close to counting but did not meet the rules. The Summit Therapeutics lung cancer drug beat Keytruda in a head-to-head trial, but it is a company announcement with no named AI role. The Ebola outbreak in Congo, now at 6,000 deaths, is bad news, but the articles give no clear official statistic showing a reversal of the prediction. Bionic hands, psychedelic brain scans in rats, autism brain diversity, nerve regeneration in mice and the calorie-restriction immune protein are early-stage or animal studies, or have no AI role. The AI-in-math and physics pieces and the study of ChatGPT use by scientists are not tied to any of the tracked predictions. One score goes down: the WHO reported that the US, Mexico and Bolivia lost measles elimination status, which is official evidence of a setback in infectious disease prevention.
+
 ## 2026-11-23
 
 **Articles found:** 200 | **Sent to the model:** 80 | **Overall progress:** 18.1%
