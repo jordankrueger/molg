@@ -3,6 +3,14 @@
 Automated weekly evaluation of AI progress predictions.
 Each entry shows what was scanned, what changed, and why.
 
+## 2026-12-07
+
+**Articles found:** 192 | **Sent to the model:** 80 | **Overall progress:** 17.9%
+
+**No changes this week.**
+
+**Summary:** I reviewed this week's articles and found nothing that meets the rules for a change. The closest candidates were an MIT Technology Review piece on AI taking over parts of the drug industry and the Nature profile of the oncologist behind a pancreatic cancer treatment. Neither gives solid evidence, such as a peer-reviewed result or a regulatory decision, showing an AI-driven advance. The Eli Lilly obesity stories (the monthly drug moving to late-stage trials and retatrutide beating Zepbound head-to-head) are real progress for biological freedom, but they come with no named AI role, so they do not count. Indonesia's HIV treatment coverage rose from 45 to 66 percent according to government data, but no AI was involved. The Ebola violence in DR Congo, the measles criticism from six governors, and the El Niño and 2°C warming stories are negative developments, but none of them directly reverses a specific prediction with solid evidence. The glucosamine and melatonin studies are preliminary and have no AI role. The OpenAI chief scientist's call for a stopping point is an opinion and a prediction, not evidence. The snake-venom antibody, osteoporosis switch, and antifungal stories are early-stage or animal work with no AI role. All scores stay unchanged.
+
 ## 2026-11-30
 
 **Articles found:** 188 | **Sent to the model:** 80 | **Overall progress:** 17.9%
