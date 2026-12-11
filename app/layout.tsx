@@ -5,6 +5,7 @@ import predictions from '../data/predictions.json'
 import summary from '../data/last-run-summary.json'
 import { formatDate } from '../components/format'
 import { LINKS, external } from '../components/links'
+import ErrorReporting from '../components/ErrorReporting'
 import './globals.css'
 
 const geist = localFont({
@@ -72,6 +73,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={geist.variable}>
       <body>
+        <ErrorReporting />
         <a className="skip" href="#main">Skip to content</a>
         <header className="wrap bar">
           <Wordmark />

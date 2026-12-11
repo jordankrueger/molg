@@ -21,6 +21,7 @@ Public repo. Live at aiprogresstracker.com (Cloudflare Pages project `molg`, aut
 - No branch protection on this repo: `gh pr merge` does not wait on a failing check, so read `gh pr checks` before merging (PR #8 merged with a failed OpenAI review, judged a false positive).
 - Weekly workflow verified end to end on GitHub 2026-10-18 (manual run, 8/8 feeds, 214 articles, no changes). First scheduled Monday run under the new rules: 2026-10-19 09:00 UTC.
 - Social: Bluesky @aiprogresstracker.com, X @AIProgressTrkr (X handles max 15 chars), Reddit copy/paste via social-week. Brag video and profile art live in `~/ClaudeCode/brag-videos/molg/`. hello@ forwards to Jordan via Cloudflare Email Routing.
+- Error reporting (2026-12-11): `components/ErrorReporting.tsx` (in the root layout) sends browser errors to the personal GlitchTip (errors.memoryalpha.net, project aiprogresstracker.com). The Sentry SDK (`components/error-sdk.mjs`, errors only, no user data, URL without query) loads only after the first error. DSN from the Pages production env var `NEXT_PUBLIC_GLITCHTIP_DSN` (no DSN = no reporting, e.g. previews). CSP `connect-src` in `public/_headers` allows errors.memoryalpha.net. Test: `scripts/error-reporting.test.mjs`.
 - Dependencies: Next.js 15.5.28 + postcss override. One Dependabot alert left (postcss-selector-parser via Tailwind 3, build-time only).
 
 ## Backlog
